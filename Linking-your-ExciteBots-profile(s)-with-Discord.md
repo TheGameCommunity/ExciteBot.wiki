@@ -6,8 +6,8 @@ Additionally, other users can know which ExciteBot profiles belong to you by usi
 # How to link
 * Begin with having ExciteBots open at the profile selection screen
 * To begin linking your profile, type `!register <username>` into a discord server that the bot is on. The bot will send you a private message with a 7 character registration code.
-* Start up Excitebots, and change your ExciteBot username to the 7 character registration code (case sensitive)
-* Log in to wifi, and stay logged in until the bot tells you that the registration was completed.
+* Change your ExciteBot username to the 7 character registration code (case sensitive)
+* Log in to wifi with the new username, and stay logged in until the bot tells you that the registration was completed.
 * That's it! You can change your username back to what it was before. 
 
 # Other Info
