@@ -5,8 +5,8 @@ Any user can execute the following commands:
 
 * `!online` - Shows you the users who are currently online
 * `!notify disable` - Disables notifications, you will not be notified when players are online
-* `!notify frequency <Integer> <TimeUnit>` - Sets the minimum amount of time that must elapse before you are notified again
-* `!notify threshold <Integer>` - Sets how many players must be online for you to be notified
+* `!notify frequency <Integer> <TimeUnit>` - Sets the minimum amount of time that must elapse before you are notified again (Default: 30 Minutes)
+* `!notify threshold <Integer>` - Sets how many players must be online for you to be notified (Default: 3)
 * `!register <Player>` - Link an ExciteBots profile with your discord.
 * `!whois <Player|DiscordUsername> [Discriminator]` - Displays information about an ExciteBots profile, or the profiles the specified discord user has registered
 
