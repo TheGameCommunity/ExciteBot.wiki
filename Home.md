@@ -12,7 +12,7 @@ Any user can execute the following commands:
 
 ## Admin Commands
 Only the bot owner and users who have a role which has been registered as an administrator with the bot can execute the following commands:
-* `!ban <DiscordUsername> <Discriminator> [Reason]` - Bans a user from using the bot permanently. They will no longer receive notifications if players are online
+* `!ban <DiscordUsername> <Discriminator> [Reason]` - Bans a user from using the bot permanently. They will no longer receive notifications if players are online.
 * `!ban <DiscordUsername> <Discriminator> <Integer> <TimeUnit> [Reason]` - Bans a user from using the bot for the specified amount of time. They will not receive notifications while banned.
 * `!pardon <DiscordUsername> <Discriminator>` - Unbans a user from using this bot
 * `!stop` - Turns off the bot. This should ONLY be used if the bot is spamming.
