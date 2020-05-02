@@ -11,6 +11,7 @@ Additionally, other users can know which ExciteBot profiles belong to you by usi
 * That's it! You can change your username back to what it was before. 
 
 # Other Info
+* Registration can take up to two minutes to complete.
+* The registration code will expire after 5 minutes
 * If more than two ExciteBots profiles exist with the same name, you can type `!register <PID>`. (get your PID under `!whois <username>`). You can also change your username and log in to wifi and stay logged in until the bot sees that you're online, and then begin the registration process.
-
 * You cannot unregister a profile. However you can move it to another discord account by executing `!register` again.
