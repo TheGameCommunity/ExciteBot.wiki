@@ -12,3 +12,5 @@ Additionally, other users can know which ExciteBot profiles belong to you by usi
 
 # Other Info
 * If more than two ExciteBots profiles exist with the same name, you can type `!register <PID>`. (get your PID under `!whois <username>`). You can also change your username and log in to wifi and stay logged in until the bot sees that you're online, and then begin the registration process.
+
+* You cannot unregister a profile. However you can move it to another discord account by executing `!register` again.
