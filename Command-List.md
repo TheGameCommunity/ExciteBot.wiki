@@ -19,7 +19,7 @@ Only the bot owner and users who have a role which has been registered as an adm
 
 ## Operator Commands
 Only the bot owner can execute these commands:
-* `backup` - Creates a backup of all data stored by the bot.
+* `!backup` - Creates a backup of all data stored by the bot.
 * `!role <add|remove> <role>` - Marks the specified role as an administrative role. Any user with this role can execute admin commands.
 
 
