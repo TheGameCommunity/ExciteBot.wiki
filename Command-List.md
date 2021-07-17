@@ -17,7 +17,6 @@ Any user can execute the following commands:
 Only bot operators and administrators can execute the following commands:
 * `!ban <DiscordUsername> <Discriminator> [Reason]` - Bans a user from using the bot permanently. They will no longer receive notifications.
 * `!ban <DiscordUsername> <Discriminator> <Integer> <TimeUnit> [Reason]` - Bans a user from using the bot for the specified amount of time. They will not receive notifications while banned.
-* `!banlist` Shows the list of banned users.
 * `!pardon <DiscordUsername> <Discriminator>` - Unbans a user from using this bot
 * `!restart` Restarts the bot. (doesn't work right now)
 * `!stop` - Turns off the bot. This should ONLY be used if the bot is spamming, or otherwise being disruptive.
