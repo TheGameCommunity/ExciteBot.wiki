@@ -8,7 +8,7 @@ Any user can execute the following commands:
 * `!notify disable` - Disables notifications, you will not be notified when players are online
 * `!notify continuous <true|false>` - Makes notifications more frequent, very spammy.
 * `!notify frequency <Integer> <TimeUnit>` - Sets the minimum amount of time that must elapse before you are notified again (Default: 30 Minutes)
-* `!notify threshold <Integer>` - Sets how many players must be online for you to be notified (Default: 3)
+* `!notify threshold <Integer>` - Sets how many players must be online for you to be notified (Default: -1 (off))
 * `!register profile <Player>` - [Link an ExciteBots profile with your discord](https://github.com/Gamebuster19901/ExciteBot/wiki/Linking-your-ExciteBots-profile(s)-with-Discord)
 * `!register wii <code>` - Links your wii to your discord account
 * `!whois <Player|DiscordUsername> [Discriminator]` - Displays information about an ExciteBots profile, or the profiles the specified discord user has registered
