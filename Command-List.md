@@ -18,6 +18,7 @@ Any user can execute the following commands:
 Only bot operators and administrators can execute the following commands:
 * `!ban <DiscordUsername> <Discriminator> [Reason]` - Bans a user from using the bot permanently. They will no longer receive notifications.
 * `!ban <DiscordUsername> <Discriminator> <Integer> <TimeUnit> [Reason]` - Bans a user from using the bot for the specified amount of time. They will not receive notifications while banned.
+* `!forceRegister <player> <discordUser>` - Registers an excitebots profile to the specified discord account. Admins can only register previously unregistered profiles.
 * `!pardon <DiscordUsername> <Discriminator>` - Unbans a user from using this bot
 * `!restart` Restarts the bot. (doesn't work right now)
 * `!stop` - Turns off the bot. This should ONLY be used if the bot is spamming, or otherwise being disruptive.
@@ -25,6 +26,7 @@ Only bot operators and administrators can execute the following commands:
 ## Operator Commands
 Only bot operators can execute these commands:
 * `!cl` - prints the changelog
+* `!forceRegister <player> <discordUser>` - Registers an excitebots profile to the specified discord account. Operators can use this to transfer already registered profiles to different discord accounts. An operator can unregister a profile by executing `!forceRegister <profile> 0`
 * `!gameData` - prints out known data about Excitebots
 * `!icondump <discordServer>` - Prints out all emoji a server has
 * `!insert profile <pid> <fc> <name>` adds an excitebot profile to the database
