@@ -5,7 +5,7 @@ Any user can execute the following commands:
 
 * `!online` - Shows you the users who are currently online
    * Alias: `!o`
-* `!me` - displays information about yourself
+* `!me` - displays information about yourself. This is essentially `!whois <You>`.
 * `!notify disable` - Disables notifications, you will not be notified when players are online
 * `!notify continuous <true|false>` - Makes notifications more frequent, very spammy.
 * `!notify frequency <Integer> <TimeUnit>` - Sets the minimum amount of time that must elapse before you are notified again (Default: 30 Minutes)
