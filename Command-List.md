@@ -11,7 +11,6 @@ Any user can execute the following commands:
 * `!notify frequency <Integer> <TimeUnit>` - Sets the minimum amount of time that must elapse before you are notified again (Default: 30 Minutes)
 * `!notify threshold <Integer>` - Sets how many players must be online for you to be notified (Default: -1 (off))
 * `!register <player>` - [Link an ExciteBots profile with your discord](https://github.com/Gamebuster19901/ExciteBot/wiki/Linking-your-ExciteBots-profile(s)-with-Discord)
-* `!register wii <code>` - Links your wii to your discord account
 * `!whois <Player|Discord|Friend Code> [Discriminator]` - Displays information about an ExciteBots profile, or the profiles the specified discord user has registered
    * Alias: `!wi`
 
